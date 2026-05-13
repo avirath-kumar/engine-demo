@@ -118,6 +118,7 @@ TOXIC_FOODS = [
     "Salt — leads to dehydration and kidney failure",
     "Mushrooms — toxic to parrots",
     "Xylitol (sugar substitute) — extremely toxic",
+    "Grapes and raisins — cause acute kidney failure in birds",
 ]
 
 
